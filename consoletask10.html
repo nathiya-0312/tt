@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display in console</title>
+</head>
+<body>
+<h3>Display Paragraph Text in Console</h3>
+
+<p id="para">Hai this is Nathiya</p>
+<button onclick="showText()">Click</button>
+
+<script>
+function showText(){
+    let text = document.getElementById("para").innerHTML;
+    console.log(text);
+}
+</script>
+</body>
+</html>

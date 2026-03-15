@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Input Value</title>
+</head>
+<body>
+    <h3>Display Input Value</h3>
+
+<input type="text" id="name" placeholder="Enter text">
+<button onclick="showText()">Show</button>
+
+<p id="result"></p>
+
+<script>
+function showText(){
+    let value = document.getElementById("name").value;
+    document.getElementById("result").innerHTML = value;
+}
+</script>
+</body>
+</html>
